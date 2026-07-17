@@ -43,4 +43,9 @@ Frontend sẽ gọi `POST /api/recommend`. Không đặt API key hoặc bí mậ
 
 ## Triển khai
 
-Nhánh production là `main`. Dự án được cấu hình cho quy trình Sites; khi kết nối GitHub/Vercel, dùng `npm run build` và kiểm tra URL triển khai trong cửa sổ ẩn danh trước khi nộp.
+Nhánh production là `main`. Dự án hỗ trợ hai quy trình:
+
+- Sites: `npm run build`
+- Vercel: `npm run build:vercel` (được khai báo trong `vercel.json`)
+
+Sau khi import repository vào Vercel, không cần đổi Build Command. Hãy kiểm tra URL triển khai trong cửa sổ ẩn danh trước khi nộp.
